@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Date Invite ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <img src="https://placekitten.com/200/200" class="cat">
+
+    <h1>
+        🌸 Will you go on a date with me ASHLY? 🌸
+    </h1>
+
+    <div class="buttons">
+
+        <button id="yesBtn">
+            Yes 💖
+        </button>
+
+        <button id="noBtn">
+            No 😢
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- Hidden Second Screen -->
+
+<div class="screen2" id="screen2">
+
+    <img src="https://media.tenor.com/l4Ih4GfVQ1UAAAAC/spongebob-happy.gif"
+         class="happy">
+
+    <h1>
+        WAIT YOU ACTUALLY SAID YES?? 😭
+    </h1>
+
+    <p>
+        I was so ready for you to say no 😂
+    </p>
+
+    <button id="nextBtn">
+        okay okay!
+    </button>
+
+</div>
+<!-- Screen 3 -->
+
+<div class="screen3" id="screen3">
+
+    <h1>📅 So... when are you free?</h1>
+
+    <input
+        type="date"
+        id="datePicker"
+    >
+
+    <br><br>
+
+    <input
+        type="time"
+        id="timePicker"
+    >
+
+    <br><br>
+
+    <button id="setDateBtn">
+        Set the Date ❤️
+    </button>
+
+</div>
+<!-- SCREEN 4 -->
+
+<div class="screen4" id="screen4">
+
+    <h1>🍽️ What would you like to eat?</h1>
+
+    <div class="food-grid">
+
+        <button class="food" data-food="🍕 Pizza">🍕 Pizza</button>
+
+        <button class="food" data-food="🍣 Sushi">🍣 Sushi</button>
+
+        <button class="food" data-food="🍔 Burgers">🍔 Burgers</button>
+
+        <button class="food" data-food="🍝 Pasta">🍝 Pasta</button>
+
+        <button class="food" data-food="🌮 Tacos">🌮 Tacos</button>
+
+        <button class="food" data-food="🍜 Ramen">🍜 Ramen</button>
+
+    </div>
+
+</div>
+<!-- SCREEN 5 -->
+
+<div class="screen5" id="screen5">
+
+    <h1>❤️ It's a Date! ❤️</h1>
+
+    <p><strong>📅 Date:</strong> <span id="finalDate"></span></p>
+
+    <p><strong>⏰ Time:</strong> <span id="finalTime"></span></p>
+
+    <p><strong>🍽️ Food:</strong> <span id="finalFood"></span></p>
+
+    <h2>🥰 Glad you didn't say no,Be ready at that time,I can't wait to see you! 🥰</h2>
+
+    <div class="hearts">
+        ❤️ ❤️ ❤️ ❤️ ❤️
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
